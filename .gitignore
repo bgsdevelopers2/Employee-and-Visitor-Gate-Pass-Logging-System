@@ -1,0 +1,14 @@
+# Environment files (never commit real credentials)
+.env
+.env.*
+!.env.example
+
+# Root-level dependency directories only (keep plugins/ and assets/vendor/)
+/vendor/
+/node_modules/
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
