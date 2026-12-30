@@ -30,8 +30,8 @@
   </style>
 
   <div class="admin-entry-link">
-    <a href="<?php echo e(base_url); ?>admin/" class="btn btn-sm btn-outline-light rounded-pill px-3">
-      <i class="fas fa-user-shield mr-1"></i> Admin Panel
+    <a href="<?php echo e(base_url); ?>admin/login.php" class="btn btn-sm btn-dark shadow rounded-pill px-3 font-weight-bold" style="border: 1px solid rgba(255,255,255,0.25);">
+      <i class="fas fa-user-shield mr-1"></i> Admin Login
     </a>
   </div>
 
@@ -120,6 +120,11 @@
                 </div>
               </div>
             </div>
+          </div>
+          <div class="card-footer text-center py-2" style="background: rgba(0, 0, 0, 0.25);">
+            <a href="<?php echo e(base_url); ?>admin/login.php" class="text-light small">
+              <i class="fas fa-lock mr-1"></i> Admin / Staff Login
+            </a>
           </div>
         </div>
       </div>

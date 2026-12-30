@@ -12,10 +12,13 @@
       min-height: 100vh;
     }
     .login-title {
+      color: #fff;
       text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.85);
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(4px);
     }
   </style>
-  <h1 class="text-center py-4 px-3 login-title"><b><?php echo e($_settings->info('name')); ?></b></h1>
+  <h1 class="text-center py-3 px-4 rounded mb-4 login-title"><b><?php echo e($_settings->info('name')); ?></b></h1>
   <div class="login-box">
     <div class="card card-outline card-primary shadow-lg">
       <div class="card-header text-center">
